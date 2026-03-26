@@ -23,6 +23,8 @@ Fig. 2 &ndash; The anisotropic diffusion filter widget.
 
  <dl>
   <dt>iterations</dt>
+  <dd>The number of iterations.
+  <dd>
  </dl>
 
 # Literatur
