@@ -21,7 +21,9 @@ Fig. 2 &ndash; The anisotropic diffusion filter widget.
 </small>
 </div>
 
- * 
+ <dl>
+  <dt>iterations</dt>
+ </dl>
 
 # Literatur
 
