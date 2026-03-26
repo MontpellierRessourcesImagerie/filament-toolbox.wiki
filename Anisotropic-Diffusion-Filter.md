@@ -25,7 +25,19 @@ Fig. 2 &ndash; The anisotropic diffusion filter widget.
   <dt>iterations</dt>
   <dd>The number of iterations.
   <dd>
+  <dt>kappa</dt>
+  <dd>
+  Conduction coefficient, e.g. 20-100. kappa controls conduction as a function of the gradient. If kappa is low small intensity gradients are able to block conduction and hence diffusion across steep edges. A large value reduces the influence of intensity gradients on conduction.
+  </dd>
+   <dt>gamma</dt>
+   <dd>
+    Controls the speed of diffusion. Pick a value <= 0.25 for stability.
+   </dd>
  </dl>
+
+# Origin
+
+ * [medpy](https://loli.github.io/medpy/reference/generated/medpy.filter.smoothing.anisotropic_diffusion.html#medpy.filter.smoothing.anisotropic_diffusion)
 
 # Literatur
 
