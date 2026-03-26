@@ -14,7 +14,7 @@ Fig. 1 &ndash; the Gaussian-filtered image, the image filtered using anisotropic
 
 
 <div align="center">
-<img width="25%" alt="image" src="https://github.com/user-attachments/assets/d2fc3ec7-eae7-407c-8fed-e2f6866c787d" />
+<img width="35%" alt="image" src="https://github.com/user-attachments/assets/d2fc3ec7-eae7-407c-8fed-e2f6866c787d" />
 <br>
 <small>
 Fig. 2 &ndash; The anisotropic diffusion filter widget.
