@@ -1,6 +1,6 @@
 # Introduction 
 
-The anisotropic diffusion filter <a href="lit-ref-01">[1]</a> smooths the image depending on a diffusion coefficient that depends on the gradient. That allows to smooth the noise while preserving structures.
+The anisotropic diffusion filter <a href="#lit-ref-01">[1]</a> smooths the image depending on a diffusion coefficient that depends on the gradient. That allows to smooth the noise while preserving structures.
 
 <div align="center">
 <img width="50%"  alt="image" src="https://github.com/user-attachments/assets/5156aad3-b2c0-426d-9b2b-0fee37ce8ce2" />
