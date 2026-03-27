@@ -41,7 +41,16 @@ Fig. 2 &ndash; The anisotropic diffusion filter widget.
     The voxel size in the x and y dimensions.
     </dd>
    <dt>step z</dt>
+    <dd>
     The voxel size in the Z dimension.
+    </dd>
+    <dt>equation</dt>
+    <dd>
+     The options are:
+      * favour high contrast edges <a href="#lit-ref-01">[1]</a>
+      * favour wide regions <a href="#lit-ref-01">[1]</a>
+      * Tukey's biweight function <a href="#lit-ref-01">[2]</a>
+    </dd>
  </dl>
 
 # Origin
@@ -50,5 +59,8 @@ Fig. 2 &ndash; The anisotropic diffusion filter widget.
 
 # Literatur
 
-<a id="lit-ref-01">
-1.</a> Perona, P., Malik, J., 1990. Scale-space and edge detection using anisotropic diffusion. IEEE Trans. Pattern Anal. Machine Intell. 12, 629–639. https://doi.org/10.1109/34.56205
+<a id="lit-ref-01"></a>
+1. Perona, P., Malik, J., 1990. [Scale-space and edge detection using anisotropic diffusion](https://doi.org/10.1109/34.56205). IEEE Trans. Pattern Anal. Machine Intell. 12, 629–639. doi: 10.1109/34.56205
+
+<a id="lit-ref-02"></a>
+1. Black, M.J., Sapiro, G., Marimont, D.H., Heeger, D., 1998. [Robust anisotropic diffusion. IEEE Trans. on Image Process](https://doi.org/10.1109/83.661192). 7, 421–432. doi: 10.1109/83.661192
