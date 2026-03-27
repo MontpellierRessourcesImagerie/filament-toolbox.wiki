@@ -55,7 +55,43 @@ Fig. 2 &ndash; The anisotropic diffusion filter widget.
     </dd>
  </dl>
 
-# Origin
+# Equations
+
+The discrete anisotropic diffusion equation:
+
+$$
+I_s^{t+1} = I_s^t + \frac{\lambda}{\left|\eta_s \right|}  \sum_{p\in\eta_s} g(\nabla I_{s,p})\nabla I_{s,p} ~~~~~~~~~~(1)
+$$
+
+where
+
+  * $I_s^t$ is the image at the pixel position $s$ at iteration $t$
+  * $\lambda$ determines the rate of diffusion
+  * $\eta_s$ the spatial neighbourhood of pixel $s$
+
+and the gradient magnitude in a given direction is
+
+$$
+\nabla I_{s,p} = I_p - I_s^t,~~~~ p \in \eta_s ~~~~~~~~~~(2)
+$$
+
+The three $g(.)$ functions are:
+
+$$
+  g(x) = \frac{1}{1 + \frac{x^2}{\kappa^2}} ~~~~~~~~~~(3)
+$$
+
+$$
+  g(x) = \exp(-\frac{x^2}{\kappa^2}) ~~~~~~~~~~(4)
+$$
+
+$$
+  g(x,\sigma) =  \begin{cases} 
+                    \frac{1}{2}[1-(\frac{x}{\sigma})^2]^2 & \left|x \right| \leq \sigma\\ 
+                    0 & \textrm{otherwise} \end{cases}  ~~~~~~~~~~ (5)
+$$
+
+# Library
 
  * [medpy](https://loli.github.io/medpy/reference/generated/medpy.filter.smoothing.anisotropic_diffusion.html#medpy.filter.smoothing.anisotropic_diffusion)
 
