@@ -78,16 +78,16 @@ $$
 The three $g(.)$ functions are:
 
 $$
-  g(x) = \frac{1}{1 + \frac{x^2}{\kappa^2}} ~~~~~~~~~~(3)
+  g(x) = \exp(-\frac{x^2}{\kappa^2}) ~~~~~~~~~~(3)
 $$
 
 $$
-  g(x) = \exp(-\frac{x^2}{\kappa^2}) ~~~~~~~~~~(4)
+  g(x) = \frac{1}{1 + \frac{x^2}{\kappa^2}} ~~~~~~~~~~(4)
 $$
 
 $$
-  g(x,\sigma) =  \begin{cases} 
-                    \frac{1}{2}[1-(\frac{x}{\sigma})^2]^2 & \left|x \right| \leq \sigma\\ 
+  g(x) =  \begin{cases} 
+                    \frac{1}{2}[1-(\frac{x}{\kappa \sqrt{2}})^2]^2 & \left|x \right| \leq \kappa \sqrt{2}\\ 
                     0 & \textrm{otherwise} \end{cases}  ~~~~~~~~~~ (5)
 $$
 
