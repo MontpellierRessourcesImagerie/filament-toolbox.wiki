@@ -10,11 +10,14 @@ Fig. 1 &ndash; the Gaussian-filtered image, the image filtered using anisotropic
 </small>
 </div>
 
+# Implementation 
+
+If the image is not a float type, the image is converted to float and the values in the image are divided by the maximum of the data type, i.e. 255 for uint8 and 65535 for uint16. The anisotropic diffusion filter is applied on the result and the image is scaled back to the original range and converted to its original data type.
+
 # Options
 
-
 <div align="center">
-<img width="35%" alt="image" src="https://github.com/user-attachments/assets/d2fc3ec7-eae7-407c-8fed-e2f6866c787d" />
+<img width="35%" alt="image" src="https://github.com/user-attachments/assets/063fa6c5-911e-4c22-ae13-7e1015db4b0d" />
 <br>
 <small>
 Fig. 2 &ndash; The anisotropic diffusion filter widget.
@@ -33,6 +36,12 @@ Fig. 2 &ndash; The anisotropic diffusion filter widget.
    <dd>
     Controls the speed of diffusion. Pick a value <= 0.25 for stability.
    </dd>
+   <dt>step xy</dt>
+    <dd>
+    The voxel size in the x and y dimensions.
+    </dd>
+   <dt>step z</dt>
+    The voxel size in the Z dimension.
  </dl>
 
 # Origin
