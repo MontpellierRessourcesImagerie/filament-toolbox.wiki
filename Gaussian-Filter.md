@@ -10,6 +10,12 @@ $$
 <img width="50%" alt="gaussian filter" src="https://github.com/user-attachments/assets/9762836a-6df8-4a8d-83e6-c79999bdb4ff" />
 <br>   
 <small>
-Fig. 1 &ndash; The input image and Gaussian filtered versions of the image with growing sigma.
+Fig. 1 &ndash; The input image and Gaussian filtered versions of the image with growing sigma from the upper left to the lower right.
 </small>
 </div>
+
+# Implementation 
+
+# Options
+
+# Library
