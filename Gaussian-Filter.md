@@ -16,6 +16,10 @@ Fig. 1 &ndash; The input image and Gaussian filtered versions of the image with 
 
 # Implementation 
 
+The multidimensional filter is implemented as a sequence of 1-D convolution filters. The Gaussian kernel will have size 
+
+$$ d_k = 2 \cdot round(4 \cdot \sigma) + 1 ~~~~~~~~~~(2) $$
+
 # Options
 
 <div align="center">
