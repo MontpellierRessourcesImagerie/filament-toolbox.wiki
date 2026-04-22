@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 
 The median filter replaces the value of a pixel by the median of the values in the neighbourhood of the pixel. 
 
