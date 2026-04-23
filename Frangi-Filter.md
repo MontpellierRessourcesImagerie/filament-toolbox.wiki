@@ -12,6 +12,15 @@ Fig. 1 &ndash; The input image and the Frangi filtered versions of the image wit
 
 # Options
 
+<div align="center">
+<img width="20%"  alt="image" src="https://github.com/user-attachments/assets/61db417e-94c4-4995-b690-9bd7222c05d0" />
+<br>   
+<small>
+Fig. 2 &ndash; The options of the Frangi Filter.
+</small>
+</div>
+
+
 # Equations
 
 # Library
