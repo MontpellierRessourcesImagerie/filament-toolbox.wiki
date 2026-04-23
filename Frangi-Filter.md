@@ -19,9 +19,21 @@ Fig. 1 &ndash; The input image and the Frangi filtered versions of the image wit
 Fig. 2 &ndash; The options of the Frangi Filter.
 </small>
 </div>
-
+<dl>
+<dt>sigmas</dt><dd>A list of scales that should correspond to the different sizes of vessels in the image.</dd>
+</dl>
 
 # Equations
+
+The Hessian matrix of a pixel in the image is a second-order square matrix of partial derivatives of the intensity at the pixel.
+
+$$ 
+H(I(x,y,z)) = \begin{bmatrix} 
+\frac{\partial^{2}I} {\partial{x^{2}}}  & \frac {\partial^{2}I} {\partial{x} \partial{y}} & \frac {\partial^{2}I} {\partial{x} \partial{z}} \\ 
+\frac { \partial^{2}I } {\partial{y} \partial{x}}  & \frac {\partial^{2}I} {\partial{y^{2}}} & \frac {\partial^{2}I} {\partial{y} \partial{z}} \\ 
+\frac { \partial^{2}I } {\partial{z} \partial{x}}  & \frac {\partial^{2}I} {\partial{z} \partial{y}} & \frac {\partial^{2}I} {\partial{z^{2}}}
+ \end{bmatrix}   ~~~~~~~~~~(1) 
+$$
 
 # Library
  - [skimage](https://scikit-image.org/docs/0.25.x/api/skimage.filters.html#skimage.filters.frangi)
