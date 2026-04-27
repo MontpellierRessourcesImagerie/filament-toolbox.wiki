@@ -97,3 +97,7 @@ where $\alpha$, $\beta$ and $\gamma$ control the sensitivity of the filter to th
 
 # Library
  - [skimage](https://scikit-image.org/docs/0.25.x/api/skimage.filters.html#skimage.filters.frangi)
+
+# Literature
+
+Frangi, A.F., Niessen, W.J., Vincken, K.L., Viergever, M.A., 1998. [Multiscale vessel enhancement filtering]( https://doi.org/10.1007/BFb0056195), in: Wells, W.M., Colchester, A., Delp, S. (Eds.), Medical Image Computing and Computer-Assisted Intervention — MICCAI’98, Lecture Notes in Computer Science. Springer Berlin Heidelberg, Berlin, Heidelberg, pp. 130–137.
