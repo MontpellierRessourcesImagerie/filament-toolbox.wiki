@@ -38,6 +38,15 @@ $$
  \end{bmatrix}   ~~~~~~~~~~(1) 
 $$
 
+Let $\lambda_{s,k}$ be the eigenvalue corresponding to the $k$-th normalized eigenvector $û_{s,k}$. The eigenvector of the Hessian matrix at a point $x_0$ and scale $s$ is a vector that is only multiplied by a scalar factor, the eigenvalue, when the Hessian transformation is applied to it:
+
+$$
+\begin{align}
+\mathcal{H}_{0,s} \hat{u}_{s,k} &= \lambda_{s,k} \hat{u}_{s,k} \\
+\Rightarrow \lambda_{s,k} &= \hat{u}_{s,k}^T \mathcal{H}_{0,s} \hat{u}_{s,k}  
+\end{align}    ~~~~~~~~~~(2) 
+$$
+
 The condition for a bright tube on a dark background is $\lambda_1 \approx 0$ and $\lambda_2 \approx \lambda_3 \ll 0$
 
 The as a measure of vesselness the geometric mean of the eigenvalues $\lambda_2$ a $\lambda_3$ is used.
@@ -46,7 +55,7 @@ $$
 \lambda_{\mbox{g-mean}_{23}} = \left\\{\begin{array} 
   _ \sqrt{\lambda_2 \lambda_3}, & \lambda_3 < \lambda_2 < 0 \\
  0, & \mbox{otherwise}
-\end{array} \right. ~~~~~~~~~~(2) 
+\end{array} \right. ~~~~~~~~~~(3) 
 $$
 
 # Library
