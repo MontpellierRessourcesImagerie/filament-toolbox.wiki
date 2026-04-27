@@ -52,3 +52,7 @@ $$
 # Library
 
  * [skimage](https://scikit-image.org/docs/0.25.x/api/skimage.filters.html#skimage.filters.sato)
+
+# Literature
+
+1. Sato, Y., Nakajima, S., Shiraga, N., Atsumi, H., Yoshida, S., Koller, T., Gerig, G., Kikinis, R., 1998. [Three-dimensional multi-scale line filter for segmentation and visualization of curvilinear structures in medical images](https://doi.org/10.1016/S1361-8415(98)80009-1). Medical Image Analysis 2, 143–168. 
