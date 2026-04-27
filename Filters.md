@@ -2,4 +2,5 @@
 1. [[Frangi Filter]]
 1. [[Gaussian Filter]]
 1. [[Median Filter]]
+1. [[Meijering Filter]]
 1. [[Sato Filter]]
