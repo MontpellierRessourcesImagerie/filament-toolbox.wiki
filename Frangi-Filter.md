@@ -89,7 +89,7 @@ Combining the above terms yields the vesselness function.
 $$
  \mathcal{V}_0(s) = \left\\{\begin{array}
        00 &\mbox{if} & \lambda_2 > 0 \mbox{ or } \lambda_3 > 0 \\
-       (1-e^{-\frac{\mathcal{R_A}^2}{2\alpha^2}}\cdote^{-\frac{\mathcal{R_B}^2}{2\beta^2}}\cdot(1-e^{-\frac{\mathcal{S}^2}{2\gamma^2}})&&
+       \left(1-e^{-\frac{\mathcal{R_A}^2}{2\alpha^2}}\cdot e^{-\frac{\mathcal{R_B}^2}{2\beta^2}}\cdot\left(1-e^{-\frac{\mathcal{S}^2}{2\gamma^2}}\right)\right)&&
  \end{array}\right. ~~~~~~~~~~(8)
 $$
 
