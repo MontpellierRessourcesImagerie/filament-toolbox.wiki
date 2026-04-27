@@ -21,6 +21,12 @@ Fig. 2 &ndash; The options of the Frangi Filter.
 </div>
 <dl>
 <dt>sigmas</dt><dd>A list of scales that should correspond to the different sizes of vessels in the image.</dd>
+<dt>alpha</dt><dd>Sensitivity of the filter to deviation from a plate like structure</dd>
+<dt>beta</dt><dd>Sensitivity of the filter to deviation from a blob like structure</dd>
+<dt>gamma</dt><dd>Sensitivity to areas of high variance. If None, half of the maximum Hessian norm is used</dd>
+<dt>black ridges</dt><dd>When selected the filter detects black ridges, otherwise white ridges</dd>
+<dt>mode</dt> <dd>The mode defines what happens at the edges of the image. Possible values are reflect, constant (0.0), nearest, mirror and warp</dd>
+
 </dl>
 
 # Equations
