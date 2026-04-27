@@ -69,14 +69,31 @@ $$
 The dissimilarity from blob-like structures is:
 
 $$
-\mathcal{R_B} = \frac {\left|\lambda_1\right|}{\sqrt{\left|\lambda_2 \lambda_3\right|}}
+\mathcal{R_B} = \frac {\left|\lambda_1\right|}{\sqrt{\left|\lambda_2 \lambda_3\right|}} ~~~~~~~~~~(5) 
 $$
 
 The dissimilarity from plate-like structures is:
 
 $$
-\mathcal{R_A} = \frac{\left|\lambda_2\right|}{\left|\lambda_3\right|}
+\mathcal{R_A} = \frac{\left|\lambda_2\right|}{\left|\lambda_3\right|}  ~~~~~~~~~~(6) 
 $$
+
+The Frobenius matrix norm is used as a measure of "second order structureness":
+
+$$
+\mathcal{S} = \left\Vert\mathcal{H}\right\Vert_F = \sqrt{\sum_{j\le D}{\lambda_j^2}}  ~~~~~~~~~~(7) 
+$$
+
+Combining the above terms yields the vesselness function.
+
+$$
+ \mathcal{V}_0(s) = \left\\{\begin{array}
+       00 &\mbox{if} & \lambda_2 > 0 \mbox{ or } \lambda_3 > 0 \\
+       (1-e^{-\frac{\mathcal{R_A}^2}{2\alpha^2}}e^{-\frac{\mathcal{R_B}^2}{2\beta^2}}(1-e^{-\frac{\mathcal{S}^2}{2\gamma^2}})&&
+ \end{array}\right.
+$$
+
+where $\alpha$, $\beta$ and $\gamma$ control the sensitivity of the filter to the measures $\mathcal{R_A}$, $\mathcal{R_B}$, and $\mathcal{S}$.
 
 # Library
  - [skimage](https://scikit-image.org/docs/0.25.x/api/skimage.filters.html#skimage.filters.frangi)
