@@ -26,3 +26,29 @@ Fig. 2 &ndash; The options of the Sato Filter.
 
 </dl>
 
+# Equations
+
+The Hessian matrix of a pixel in the image is a second-order square matrix of partial derivatives of the intensity at the pixel.
+
+$$ 
+\mathcal{H}(I(x,y,z)) = \begin{bmatrix} 
+\frac{\partial^{2}I} {\partial{x^{2}}}  & \frac {\partial^{2}I} {\partial{x} \partial{y}} & \frac {\partial^{2}I} {\partial{x} \partial{z}} \\ 
+\frac { \partial^{2}I } {\partial{y} \partial{x}}  & \frac {\partial^{2}I} {\partial{y^{2}}} & \frac {\partial^{2}I} {\partial{y} \partial{z}} \\ 
+\frac { \partial^{2}I } {\partial{z} \partial{x}}  & \frac {\partial^{2}I} {\partial{z} \partial{y}} & \frac {\partial^{2}I} {\partial{z^{2}}}
+ \end{bmatrix}   ~~~~~~~~~~(1) 
+$$
+
+The condition for a bright tube on a dark background is $\lambda_1 \approx 0$ and $\lambda_2 \approx \lambda_3 \ll 0$
+
+The as a measure of vesselness the geometric mean of the eigenvalues $\lambda_2$ a $\lambda_3$ is used.
+
+$$
+\lambda_{\mbox{g-mean}_{23}} = \left\\{\begin{array} 
+  _ \sqrt{\lambda_2 \lambda_3}, & \lambda_3 < \lambda_2 < 0 \\
+ 0, & \mbox{otherwise}
+\end{array} \right. ~~~~~~~~~~(2) 
+$$
+
+# Library
+
+ * [skimage](https://scikit-image.org/docs/0.25.x/api/skimage.filters.html#skimage.filters.sato)
