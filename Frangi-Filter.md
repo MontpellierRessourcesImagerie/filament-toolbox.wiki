@@ -34,11 +34,48 @@ Fig. 2 &ndash; The options of the Frangi Filter.
 The Hessian matrix of a pixel in the image is a second-order square matrix of partial derivatives of the intensity at the pixel.
 
 $$ 
-H(I(x,y,z)) = \begin{bmatrix} 
+\mathcal{H}(I(x,y,z)) = \begin{bmatrix} 
 \frac{\partial^{2}I} {\partial{x^{2}}}  & \frac {\partial^{2}I} {\partial{x} \partial{y}} & \frac {\partial^{2}I} {\partial{x} \partial{z}} \\ 
 \frac { \partial^{2}I } {\partial{y} \partial{x}}  & \frac {\partial^{2}I} {\partial{y^{2}}} & \frac {\partial^{2}I} {\partial{y} \partial{z}} \\ 
 \frac { \partial^{2}I } {\partial{z} \partial{x}}  & \frac {\partial^{2}I} {\partial{z} \partial{y}} & \frac {\partial^{2}I} {\partial{z^{2}}}
  \end{bmatrix}   ~~~~~~~~~~(1) 
+$$
+
+Let $\lambda_{s,k}$ be the eigenvalue corresponding to the $k$-th normalized eigenvector $û_{s,k}$. The eigenvector of the Hessian matrix at a point $x_0$ and scale $s$ is a vector that is only multiplied by a scalar factor, the eigenvalue, when the Hessian transformation is applied to it:
+
+$$
+\begin{align}
+\mathcal{H}_{0,s} \hat{u}_{s,k} &= \lambda_{s,k} \hat{u}_{s,k} \\
+\Rightarrow \lambda_{s,k} &= \hat{u}_{s,k}^T \mathcal{H}_{0,s} \hat{u}_{s,k}  
+\end{align}    ~~~~~~~~~~(2) 
+$$
+
+Let $\lambda_k$ be the eigenvalue with the $k$-th smallest magnitude:
+
+$$
+\left|\lambda_1\right| \leq \left|\lambda_2\right| \leq \left|\lambda_3\right| ~~~~~~~~~~(3) 
+$$
+
+For a bright tubular structure on a dark background:
+
+$$
+\begin{align}
+\left|\lambda_1\right| &\approx 0  \\
+\left|\lambda_1\right| &\ll \left|\lambda_2\right| \\
+\lambda_2 &\approx \\lambda_3
+\end{align} ~~~~~~~~~~(4) 
+$$
+
+The dissimilarity from blob-like structures is:
+
+$$
+\mathcal{R_B} = \frac {\left|\lambda_1\right|}{\sqrt{\left|\lambda_2 \lambda_3\right|}}
+$$
+
+The dissimilarity from plate-like structures is:
+
+$$
+\mathcal{R_A} = \frac{\left|\lambda_2\right|}{\left|\lambda_3\right|}
 $$
 
 # Library
