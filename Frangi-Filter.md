@@ -90,7 +90,7 @@ $$
  \mathcal{V}_0(s) = \left\\{\begin{array}
        00 &\mbox{if} & \lambda_2 > 0 \mbox{ or } \lambda_3 > 0 \\
        (1-e^{-\frac{\mathcal{R_A}^2}{2\alpha^2}}e^{-\frac{\mathcal{R_B}^2}{2\beta^2}}(1-e^{-\frac{\mathcal{S}^2}{2\gamma^2}})&&
- \end{array}\right.
+ \end{array}\right. ~~~~~~~~~~(8)
 $$
 
 where $\alpha$, $\beta$ and $\gamma$ control the sensitivity of the filter to the measures $\mathcal{R_A}$, $\mathcal{R_B}$, and $\mathcal{S}$.
