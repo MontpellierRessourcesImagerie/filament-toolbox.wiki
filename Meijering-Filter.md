@@ -69,7 +69,7 @@ $$
 \end{array} \right. ~~~~~~~~~~(4) 
 $$
 
-where $\lambda(x)$ is the eigenvalue with the largest magnitude at x and $\lambda_min$ is the smallest $\lambda$ over all pixels.
+where $\lambda(x)$ is the eigenvalue with the largest magnitude at x and $\lambda_{min}$ is the smallest $\lambda$ over all pixels.
 
 # Library
  - [skimage](https://scikit-image.org/docs/0.25.x/api/skimage.filters.html#skimage.filters.meijering)
