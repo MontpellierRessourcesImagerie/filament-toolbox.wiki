@@ -39,7 +39,7 @@ The eigenvectors and eigenvalues are computed from a slightly modified Hessian m
 
 
 $$ 
-\mathcal{\breve{H}}(I(x,y,z)) = \begin{bmatrix} 
+\mathcal{\breve{H}}_f(x) = \begin{bmatrix} 
  f_{xx}(x) + \alpha f_{yy}(x) + \alpha f_{zz}(x) & (1-\alpha)f_{xy}(x) & (1-\alpha)f_{xz}(x)\\ 
  (1-\alpha)f_{xy}(x) & f_{yy}(x) + \alpha f_{xx}(x) + \alpha f_{zz}(x) & (1-\alpha)f_{yz}(x) \\
  (1-\alpha)f_{xz}(x) & (1-\alpha)f_{yz}(x) & f_{zz}(x) + \alpha f_{yy}(x) + \alpha f_{xx}(x) 
