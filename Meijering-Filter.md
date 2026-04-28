@@ -71,6 +71,21 @@ $$
 
 where $\lambda(x)$ is the eigenvalue with the largest magnitude at x and $\lambda_{min}$ is the smallest $\lambda$ over all pixels.
 
+# Implementation
+
+The [implementation](https://github.com/scikit-image/scikit-image/blob/v0.26.0/src/skimage/filters/ridges.py) in skimage works as follows.
+
+1. The image is converted to a float type
+1. If the user asks for white ridges, the converted image is multiplied by minus 1
+1. If alpha is not given, it is set to 1 / (image.ndim + 1), i.e. 1/4 for 3D and 1/3 for 2D.
+1. A 3x3 or 2x2 matrix mtx with 1 in the diagonal and alpha elsewhere is created
+1. For each given sigma:
+   1.  Compute normalized eigenvalues $l_i = e_i + \sum_{j!=i} alpha * e_j$, by taking the dot-product of mtx with the eigenvalues for each pixel
+   1. Get the eigenvalue with the largest magnitude at each pixel
+   1. Remove negative values
+   1. Normalize to the [0,1] by dividing each value by the maximum of all eigenvalues
+   1. Take the maximum value for the current sigma and the previous sigma (or zero if this is the first).
+
 # Library
  - [skimage](https://scikit-image.org/docs/0.25.x/api/skimage.filters.html#skimage.filters.meijering)
 
