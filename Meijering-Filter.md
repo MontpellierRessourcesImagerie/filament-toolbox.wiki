@@ -60,6 +60,17 @@ $$
 \end{array} \right. ~~~~~~~~~~(3) 
 $$
 
+The "Neuriteness" is given by:
+
+$$
+\rho(x) = \left\\{ \begin{array}
+ _\frac{\lambda(x)}{\lambda_{min}} & \mbox{   if   } & \lambda(x) < 0 \\
+ 0 & \mbox{   if   } & \lambda(x) \ge 0
+\end{array} \right. ~~~~~~~~~~(4) 
+$$
+
+where $\lambda(x)$ is the largest eigenvalue at x and $\lambda_min$ is the smallest $\lambda$ over all pixels.
+
 # Library
  - [skimage](https://scikit-image.org/docs/0.25.x/api/skimage.filters.html#skimage.filters.meijering)
 
