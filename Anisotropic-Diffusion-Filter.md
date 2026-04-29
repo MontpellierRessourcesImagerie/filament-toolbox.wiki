@@ -6,7 +6,7 @@ The anisotropic diffusion filter <a href="#lit-ref-01">[1]</a> smooths the image
 <img width="50%"  alt="image" src="https://github.com/user-attachments/assets/5156aad3-b2c0-426d-9b2b-0fee37ce8ce2" />
 <br>   
 <small>
-Fig. 1 &ndash; the Gaussian-filtered image, the image filtered using anisotropic diffusion and the input image.
+Fig. 1 &ndash; The Gaussian-filtered image, the image filtered using anisotropic diffusion and the input image.
 </small>
 </div>
 
