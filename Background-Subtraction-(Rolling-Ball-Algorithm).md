@@ -8,5 +8,5 @@ The rolling ball algorithm is used to estimate and remove the inhomogeneous back
 
 # Literature
 
-<a id="ref-1">
-1. Sternberg, 1983. [Biomedical Image Processing](https://doi.org/10.1109/MC.1983.1654163). Computer 16, 22–34.</a>
+1. Sternberg, 1983. [Biomedical Image Processing](https://doi.org/10.1109/MC.1983.1654163). Computer 16, 22–34.
+<a id="ref-1"></a>
