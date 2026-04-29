@@ -19,7 +19,9 @@ Fig. 1 &ndash; The input image and the image after the background correction wit
 Fig. 2 &ndash; The background correction widget.
 </small>
 </div>
-
+<dl>
+<dt>radius</dt><dd>The radius of the rolling ball, should be larger than the radius of the smallest structure you want to keep.</dd>
+</d>
 
 # Library
 
