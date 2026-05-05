@@ -26,6 +26,12 @@ Fig. 1 &ndash; The options of the local thickness operation.
 
 # Implementation
 
+For 3D images the image resolution must be isotropic to obtain correct results.
+
+
+
+# Equations
+
 # Library
  
  - [localthickness](https://github.com/vedranaa/local-thickness)
