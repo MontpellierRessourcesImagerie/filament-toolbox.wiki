@@ -39,7 +39,7 @@ The image resolution and the voxel size need to both to be isotropic for correct
 The local thickness at a voxel in an object is defined as the radius of the largest sphere, that contains the voxel and that fits completely into the object.
 
 $$
-  t(\vec{x}) = max\left\\{r \in \mathbb{R}:\vec{x} \in S(\vec{c},r) \subseteq A,\vec{c} \in \mathbb{R}^3\right\\}  ~~~~~~~~~~(1)
+  t(\vec{x}) = \max\left\\{r \in \mathbb{R}:\vec{x} \in S(\vec{c},r) \subseteq A,\vec{c} \in \mathbb{R}^3\right\\}  ~~~~~~~~~~(1)
 $$ 
 
 where $A \subset \mathbb{R}^3$ is an object in the image and $S$ is a sphere centered at $\vec{c}$ with radius $r$. 
