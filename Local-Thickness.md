@@ -42,8 +42,36 @@ $$
   t(\vec{x}) = \max\left\\{r \in \mathbb{R}:\vec{x} \in S(\vec{c},r) \subseteq A,\vec{c} \in \mathbb{R}^3\right\\}  ~~~~~~~~~~(1)
 $$ 
 
-where $A \subset \mathbb{R}^3$ is an object in the image and $S$ is a sphere centered at $\vec{c}$ with radius $r$. 
+where $A \subset \mathbb{R}^3$ is an object in the image and $S$ is a sphere centered at $\vec{c}$ with radius $r$. The local thickness outside of an object is usually set to zero: $t(x) = 0$ for $x$ outside $A$.
 
+A naive implementation would have to consider multiple points $\vec{c}$ and multiple radii $r$ for each point $\vec{x}$. A more efficient implementation is based on the distance map and dilation (maximum over the structuring element) with spherical structuring elements of different radii. 
+
+The distance map is defined as:
+
+$$
+  d(\vec{x}) = \max\left\\{r \in  \mathbb{R}: S(\vec{x}, r) \subseteq A \right\\} ~~~~~~~~~~(2)
+$$
+
+The grayscale super-level of the distance map for a radius r is the distance map with all values bigger than r set to zero.
+
+$$
+ d_r(\vec{x}) = \begin{cases} 
+                  d(\vec{x}) & r \leq d(\vec{x}) \\
+                  0 & \textrm{elsewhere}
+                 \end{cases}  ~~~~~~~~~~ (3)
+$$
+
+Let $d_r \bigoplus S_r$ be the dilation of the super-level r of the distance map with the sphere of radius r. It is evident that the local thickness is larger than this dilation for every $r$:
+
+$$
+ (d_r \bigoplus S_r)(\vec{x}) \leq t(\vec{x}) \mbox{, for every }r \in  \mathbb{R}  ~~~~~~~~~~ (4)
+$$
+
+We also know that if r is equal to the local thickness, the dilation of the super-level r of the distance map with the sphere of radius r is also equal to the local thickness. Therefore the local thickness is:
+
+$$
+ t = \max\left\\{d_r \bigoplus S_r, r \in \mathbb{R}\right\\} ~~~~~~~~~~ (5)
+$$
 
 # Library
  
