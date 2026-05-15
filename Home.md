@@ -13,3 +13,5 @@ Welcome to the filament-toolbox wiki!
         1. [[Frangi Filter]]
         1. [[Meijering Filter]]
         1. [[Sato Filter]]
+    1. Tracing
+        1. [[Brightest Path Tracing]]
