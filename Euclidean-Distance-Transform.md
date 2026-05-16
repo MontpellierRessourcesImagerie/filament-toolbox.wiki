@@ -13,7 +13,7 @@ Fig. 1 &ndash; The voxel values represent the shortest euclidean distance to a b
 # Options
 
 <div align="center">
-<img width="25%"  alt="image" src="https://github.com/user-attachments/assets/1969f738-de7a-4d90-92d7-6d3152e778d3" />
+<img width="35%"  alt="image" src="https://github.com/user-attachments/assets/1969f738-de7a-4d90-92d7-6d3152e778d3" />
 <br>   
 <small>
 Fig. 1 &ndash; The only option of the operation is the input mask. 
