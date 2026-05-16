@@ -1,8 +1,8 @@
 Welcome to the filament-toolbox wiki!
 
+1. Background
+    1. [[Background Subtraction (Rolling Ball Algorithm)]]
 1. Filters
-    1. Background
-        1. [[Background Subtraction (Rolling Ball Algorithm)]]
     1. Morphology
         1. [[Local Thickness]]
     1. Noise
@@ -13,5 +13,7 @@ Welcome to the filament-toolbox wiki!
         1. [[Frangi Filter]]
         1. [[Meijering Filter]]
         1. [[Sato Filter]]
-    1. Tracing
-        1. [[Brightest Path Tracing]]
+1. Measurements
+    1. [[Measure Skeleton]]
+1. Tracing
+    1. [[Brightest Path Tracing]]
