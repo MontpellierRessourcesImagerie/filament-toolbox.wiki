@@ -13,6 +13,7 @@ Welcome to the filament-toolbox wiki!
         1. [[Sato Filter]]
 1. Measurements
     1. [[Measure Skeleton]]
+    1. [[Measure Labels]]
 1. Morphology
     1. [[Clear Borders]]
     1. [[Closing]]
