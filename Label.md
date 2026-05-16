@@ -27,4 +27,4 @@ Fig. 2 &ndash; The options of the label operation.
 
 # Library
 
- - [label](https://scikit-image.org/docs/stable/api/skimage.measure.html#skimage.measure.label)
+ - [skimage](https://scikit-image.org/docs/stable/api/skimage.measure.html#skimage.measure.label)
