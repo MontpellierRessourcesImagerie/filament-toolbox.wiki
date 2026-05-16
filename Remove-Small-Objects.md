@@ -25,5 +25,7 @@ Fig. 1 &ndash; The options of the remove small objects operation.
 <dt>max. size</dt><dd>Labels with a volume up to (and including) this size will be removed.</dd>
 </dl>
 
+# Library
 
+ - [skimage](https://scikit-image.org/docs/stable/api/skimage.morphology.html#skimage.morphology.remove_small_objects)
 
