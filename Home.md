@@ -15,6 +15,7 @@ Welcome to the filament-toolbox wiki!
     1. [[Measure Skeleton]]
 1. Morphology
     1. [[Clear Borders]]
+    1. [[Closing]]
     1. [[Local Thickness]]
 1. Tracing
     1. [[Brightest Path Tracing]]
