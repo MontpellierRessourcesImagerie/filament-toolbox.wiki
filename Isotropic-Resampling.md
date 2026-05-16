@@ -26,7 +26,7 @@ Fig. 2 &ndash; The only option of the operation is the input image.
 </div>
 
 <dl>
-<dt>image</dt><dd>The inout image.</dd>
+<dt>image</dt><dd>The input image.</dd>
 </dl>
 
 # Library
