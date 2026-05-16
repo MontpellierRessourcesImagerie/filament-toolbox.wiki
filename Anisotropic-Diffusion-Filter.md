@@ -95,7 +95,7 @@ $$
 
  * [medpy](https://loli.github.io/medpy/reference/generated/medpy.filter.smoothing.anisotropic_diffusion.html#medpy.filter.smoothing.anisotropic_diffusion)
 
-# Literatur
+# Literature
 
 <a id="lit-ref-01"></a>
 1. Perona, P., Malik, J., 1990. [Scale-space and edge detection using anisotropic diffusion](https://doi.org/10.1109/34.56205). IEEE Trans. Pattern Anal. Machine Intell. 12, 629–639.
