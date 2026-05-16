@@ -19,6 +19,7 @@ Welcome to the filament-toolbox wiki!
     1. [[Dilate]]
     1. [[Label]]
     1. [[Local Thickness]]
+    1. [[Remove Small Objects]]
 1. Sampling
     1. [[Isotropic Resampling]]
 1. Tracing
