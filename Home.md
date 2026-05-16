@@ -20,3 +20,5 @@ Welcome to the filament-toolbox wiki!
     1. [[Local Thickness]]
 1. Tracing
     1. [[Brightest Path Tracing]]
+1. Transforms
+    1. [[Euclidean Distance Transform]]
