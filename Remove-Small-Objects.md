@@ -28,4 +28,3 @@ Fig. 1 &ndash; The options of the remove small objects operation.
 # Library
 
  - [skimage](https://scikit-image.org/docs/stable/api/skimage.morphology.html#skimage.morphology.remove_small_objects)
-
