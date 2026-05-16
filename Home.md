@@ -17,6 +17,7 @@ Welcome to the filament-toolbox wiki!
     1. [[Clear Borders]]
     1. [[Closing]]
     1. [[Dilate]]
+    1. [[Label]]
     1. [[Local Thickness]]
 1. Sampling
     1. [[Isotropic Resampling]]
