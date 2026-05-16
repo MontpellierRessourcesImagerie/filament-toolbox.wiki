@@ -18,6 +18,8 @@ Welcome to the filament-toolbox wiki!
     1. [[Closing]]
     1. [[Dilate]]
     1. [[Local Thickness]]
+1. Sampling
+    1. [[Isotropic Resampling]]
 1. Tracing
     1. [[Brightest Path Tracing]]
 1. Transforms
