@@ -13,7 +13,7 @@ Fig. 1 &ndash; The skeleton calculated with Zhang in yellow and Lee in blue. Pix
 # Options
 
 <div align="center">
-<img width="25%"  alt="image" src="https://github.com/user-attachments/assets/ff5c3435-9ddc-4eb3-9653-d7f961d76cda" />
+<img width="20%"  alt="image" src="https://github.com/user-attachments/assets/ff5c3435-9ddc-4eb3-9653-d7f961d76cda" />
 <br>   
 <small>
 Fig. 1 &ndash; The options are the input mask and the skeletonization method.
