@@ -15,7 +15,7 @@ Welcome to the filament-toolbox wiki!
     1. [[Measure Skeleton]]
     1. [[Measure Labels]]
 1. Metrics
-    1. [[Calculate Metrics]]
+    1. [[Calculate Metrics]] (Dice and clDice)
 1. Morphology
     1. [[Clear Borders]]
     1. [[Closing]]
