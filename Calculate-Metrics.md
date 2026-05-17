@@ -42,8 +42,30 @@ Fig. 1 &ndash; The options of the metrics calculation.
 The Dice-Sørensen coefficient is defined as 2 times the number of overlapping foreground voxels divided by the sum of the foreground voxels in the two masks.
 
 $$
- DSC =  \frac{2 \left| A \cap B \right| }{ \left| A \right| + \left|B \right| }
+ DSC =  \frac{2 \left| A \cap B \right| }{ \left| A \right| + \left|B \right| }    ~~~~~~~~~~(1)
 $$
+
+# The centerline Dice metric
+
+Let $V_L$ and $V_P$ be the ground-truth mask and the predicted mask and $S_L$ and $S_P$ the skeletons of the two masks. The topological precision is the part of the skeleton of the prediction, that lies within the ground-truth mask. 
+
+$$
+ T_{prec}(S_P , V_L) = \frac{ \left| S_P \cap V_L \right| }{ \left| S_P \right| }    ~~~~~~~~~~(2)
+$$
+
+The topological sensitivity (recall) is the part of the skeleton of the ground truth, that lies within the predicted mask.
+
+$$
+ T_{sens}(S_L , V_P) = \frac{ \left| S_L \cap V_P \right| }{ \left| S_L \right| }    ~~~~~~~~~~(3)
+$$
+
+The clDice is defined as the harmonic mean of the topological precision and the topological sensitivity.
+
+$$
+ clDice(V_L, V_P) = 2 \times \frac{T_{prec}(S_P , V_L) \times T_{sens}(S_L , V_P)}{T_{prec}(S_P , V_L) + T_{sens}(S_L , V_P)}
+$$
+
+Machine learning needs differentiable loss-functions, [3] proposes a metric which is a combination of a soft-Dice and a soft-clDice metric. 
 
 # Literature
 
