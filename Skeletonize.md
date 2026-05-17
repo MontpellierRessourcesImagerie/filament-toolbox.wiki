@@ -12,10 +12,10 @@ Fig. 1 &ndash; The skeleton calculated with Zhang in yellow and Lee in blue. Pix
 
 # Literature
 
-<dev id="lit-1"></dev>
+<a id="lit-1"></a>
 1. Zhang, T.Y., Suen, C.Y., 1984. [A fast parallel algorithm for thinning digital patterns](https://doi.org/10.1145/357994.358023). Commun. ACM 27, 236–239. 
 
-<dev id="lit-2"></dev>
+<a id="lit-2"></a>
 1. Lee, T.C., Kashyap, R.L., Chu, C.N., 1994. [Building Skeleton Models via 3-D Medial Surface Axis Thinning Algorithms](https://doi.org/10.1006/cgip.1994.1042). CVGIP: Graphical Models and Image Processing 56, 462–478. 
 
 
