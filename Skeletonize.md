@@ -10,6 +10,21 @@ Fig. 1 &ndash; The skeleton calculated with Zhang in yellow and Lee in blue. Pix
 </small>
 </div>
 
+# Options
+
+<div align="center">
+<img width="25%"  alt="image" src="https://github.com/user-attachments/assets/ff5c3435-9ddc-4eb3-9653-d7f961d76cda" />
+<br>   
+<small>
+Fig. 1 &ndash; The options are the input mask and the skeletonization method.
+</small>
+</div>
+
+<dl>
+<dt>image</dt><dd>The labels layer containing the input mask</dd>
+<dt>method</dt><dd>The skeltonization method <code>zhang</code> for 2D images or <code>lee</code> for 2D and 3D images</dd>
+</dl>
+
 # Literature
 
 <a id="lit-1"></a>
