@@ -1,6 +1,6 @@
 # Introduction
 
-The medial axis transform (MAT) [1] is defined as the set of points inside of the region, that has more than one closest point on the border of the region. From the MAT, i.e. the point set together with the closest distance to the border for each point, the object can be reconstructed as the envelop of the circles around the points of the MAT with the radius given by the distance for each point.
+The medial axis transform (MAT) [1] is defined as the set of all points inside of the region, that have more than one closest point on the border of the region. From the MAT, i.e. the point set together with the closest distance to the border for each point, the object can be reconstructed as the envelop of the circles around the points of the MAT with the radius given by the distance for each point.
 
 <div align="center">
 <img width="25%"  alt="image" src="https://github.com/user-attachments/assets/046df8fa-5fff-4414-ac16-5737ba1d4c6d" />
