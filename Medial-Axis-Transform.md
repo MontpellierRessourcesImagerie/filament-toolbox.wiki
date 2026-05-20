@@ -31,6 +31,10 @@ The operation only works on 2D images. This algorithm computes the medial axis t
 
 Note: You need to eliminate objects touching the borders of the image. Since there borders are not fully known, the MAT can not be calculated correctly for them.
 
+# Library
+
+ - [skimage](https://scikit-image.org/docs/stable/api/skimage.morphology.html#skimage.morphology.medial_axis)
+
 # Literature
 
 1. H. Blum, [A transformation for extracting new descriptors of shape](https://pageperso.lif.univ-mrs.fr/~edouard.thiel/rech/1967-blum.pdf), en: W. Wathen-Dunn (ed), Model for the perception of speech and Visual from, MIT Press, Cambrige, MA, U.S.A., p. 362-380, 1967.
