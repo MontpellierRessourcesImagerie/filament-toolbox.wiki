@@ -1,6 +1,6 @@
 Welcome to the filament-toolbox wiki! 
 
-You can find a presentation about some of the concepts on which the tools in the box are based here: [Segmentation.and.analysis.of.filament.like.structures.pdf](https://github.com/MontpellierRessourcesImagerie/filament-toolbox/releases/download/v1.0.2/Segmentation.and.analysis.of.filament.like.structures.pdf)
+You can find a presentation about some of the concepts on which the tools in the box are based here: [Segmentation_and_analysis_of_filament_like_structures.pdf](https://github.com/MontpellierRessourcesImagerie/filament-toolbox/releases/download/v1.0.2/Segmentation_and_analysis_of_filament_like_structures.pdf)
 
 1. Background
     1. [[Background Subtraction (Rolling Ball Algorithm)]]
