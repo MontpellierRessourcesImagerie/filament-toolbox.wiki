@@ -60,6 +60,12 @@ The operation only works on 2D images. This algorithm computes the medial axis t
 
 Note: You need to eliminate objects touching the borders of the image. Since there borders are not fully known, the MAT can not be calculated correctly for them.
 
+## Kimimaro (teasar) method
+
+The implementation takes 
+1. Find an arbitrary foreground voxel
+2. 
+
 # Library
 
  - [skimage](https://scikit-image.org/docs/stable/api/skimage.morphology.html#skimage.morphology.medial_axis)
