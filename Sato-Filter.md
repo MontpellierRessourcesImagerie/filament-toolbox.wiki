@@ -49,7 +49,7 @@ $$
 
 The condition for a bright tube on a dark background is $\lambda_1 \approx 0$ and $\lambda_2 \approx \lambda_3 \ll 0$
 
-The as a measure of vesselness the geometric mean of the eigenvalues $\lambda_2$ and $\lambda_3$ is used.
+As a measure of vesselness the geometric mean of the eigenvalues $\lambda_2$ and $\lambda_3$ is used.
 
 $$
 \lambda_{\mbox{g-mean}_{23}} = \left\\{\begin{array} 
