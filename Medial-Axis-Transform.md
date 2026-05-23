@@ -62,9 +62,31 @@ Note: You need to eliminate objects touching the borders of the image. Since the
 
 ## Kimimaro (teasar) method
 
-The implementation takes 
+The implementation takes a binary mask as an input and calculates the MAT as a binary mask of the skeleton and the ridge of the EDT.
+
 1. Find an arbitrary foreground voxel
-2. 
+2. Find the furthest away point from that voxel, this is the root
+3. Calculate the penalized distance from root field pdrf:
+
+$$
+\mathbb{P}(x,y,z) = \mathbf{k} \left( 1 - \frac{\mathbb{D}(x,y,z)}{\max(\mathbb{D})^{1.01}} \right)^\mathbf{r} + \frac{\mathbb{D}_r}{\max(\mathbb{D}_r)} ~~~~~~~~~~(1)
+$$
+
+where $\mathbb{D}(x,y,z)$ is the euclidean distance of the voxel from the boundary, $k$ is the pdrf scale, r the pdrf exponent and $\mathbb{D}_r$ the geodesic distance from the root. The first term will keep the tracing in the middle and the second term makes sure that there is always a gradient for the tracing.  
+
+4. Find the most geodescically distant point p from the root
+
+5. Use Dijkstra's algorithm to find the shortest path from the root to p through the pdrf.
+
+6. Invalidate foreground pixels around the shortest path by using a rolling ball of variable radius $r$ centred on the path:
+
+$$
+ r(x,y,z) = \mathbf{scale} \cdot \mathbb{D}(x,y,z) + \mathbf{const} ~~~~~~~~~~(2)
+$$
+
+7. Find the point with the maximal distance from root among the remaining point/
+
+8. Repeat the procedure from step 5, until no more foreground pixels are left
 
 # Library
 
